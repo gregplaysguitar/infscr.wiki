@@ -12,14 +12,14 @@ Requirements
 API
 ---
 
-var infscr = new window.Infscr({
-  container: htmlelement,
-  contentSelector: string,
-  nextSelector: string,
+    var infscr = new window.Infscr({
+      container: htmlelement,
+      contentSelector: string,
+      nextSelector: string,
   
-  // other options - content loaded events/callbacks
-  // needs hooks for layout libraries
-});
+      // other options - content loaded events/callbacks
+      // needs hooks for layout libraries
+    });
 
 
 Back button ideas
