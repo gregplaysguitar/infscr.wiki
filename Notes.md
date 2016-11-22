@@ -9,6 +9,18 @@ Requirements
 - no dependencies (jquery free, but works optionally as a jquery plugin)
 - Can't rely on custom backend implementations for back button fix
 
+API
+---
+
+var infscr = new window.Infscr({
+  container: htmlelement,
+  contentSelector: string,
+  nextSelector: string,
+  
+  // other options - content loaded events/callbacks
+  // needs hooks for layout libraries
+});
+
 
 Back button ideas
 -----------------
