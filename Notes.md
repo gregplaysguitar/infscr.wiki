@@ -33,6 +33,7 @@ Back button ideas
 2. Save cached content in localstorage
 
    - would need to avoid any prompts to the user to enable this
+   - <http://dev-test.nemikor.com/web-storage/support-test/> - 5mb should be plenty?
 
 3. Remember container height and page number; load pages sequentially into
    container.
