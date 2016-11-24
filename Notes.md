@@ -39,6 +39,8 @@ Back button ideas
 
    - could be crazy/silly with lots of pages
    - but, probably works in all cases with no customisation
+   - Use <https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage> 
+     with cookie fallback
 
 4. Remember container height and page number, and somehow remember element
    positioning, so just load in current page. Load in previous pages if the
