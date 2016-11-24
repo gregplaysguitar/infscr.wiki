@@ -34,6 +34,7 @@ Back button ideas
 
    - would need to avoid any prompts to the user to enable this
    - <http://dev-test.nemikor.com/web-storage/support-test/> - 5mb should be plenty?
+   - store up to a certain mb then stop? can we query sessionStorage size?
 
 3. Remember container height and page number; load pages sequentially into
    container.
