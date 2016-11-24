@@ -30,7 +30,7 @@ Back button ideas
    - requires ajax page loading and integration with whatever ajax system
      is in use
 
-2. Save cached content in localstorage
+2. Save cached content in sessionStorage
 
    - would need to avoid any prompts to the user to enable this
    - <http://dev-test.nemikor.com/web-storage/support-test/> - 5mb should be plenty?
