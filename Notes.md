@@ -53,3 +53,12 @@ Back button ideas
    sort of mechanism to view previous.
 
    - might seem a bit shonky to the user
+
+Links
+-----
+
+https://ponyfoo.com/articles/testing-javascript-modules-with-tape
+https://www.smashingmagazine.com/2016/03/pagination-infinite-scrolling-load-more-buttons/
+http://sinonjs.org
+https://medium.com/javascript-scene/why-i-use-tape-instead-of-mocha-so-should-you-6aa105d8eaf4#.w4fu7ole2
+https://github.com/ericelliott/essential-javascript-links/blob/master/README.md
