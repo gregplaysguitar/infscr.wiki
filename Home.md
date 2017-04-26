@@ -1,1 +1,1 @@
-Welcome to the infscr wiki!
+See [notes](Notes)
