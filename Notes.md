@@ -55,6 +55,19 @@ Back button ideas
 
    - might seem a bit shonky to the user
 
+Ideas
+-----
+
+- canOverwrite method to check whether the current page can be overwritten
+  by cached content?
+
+- Need a "sanity check" value which can be compared to see if the cached
+  content matches. Default could be length of html, or don't use by default.
+  For cag it's the href of the next link as this contains the order_token
+
+- use #fragment to remember which page we're at, might solve above problems
+
+
 Links
 -----
 
